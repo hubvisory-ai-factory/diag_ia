@@ -1,0 +1,7 @@
+name: i89073 probe
+on: pull_request
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "i89073 workflow reached run=${{ github.run_id }} sha=${{ github.sha }}"
